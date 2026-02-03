@@ -739,22 +739,6 @@ Contributions make the open-source community an amazing place to learn, inspire,
 - **Commits**: Use clear, descriptive commit messages
 - **Issues**: Check existing issues before creating new ones
 
----
-
-## 🐛 Bug Reports & Feature Requests
-
-Found a bug or have a feature suggestion?
-
-- **Bug Reports**: [Open an issue](https://github.com/Divyansh3105/public-utility-management-system/issues) with the "bug" label
-- **Feature Requests**: [Open an issue](https://github.com/Divyansh3105/public-utility-management-system/issues) with the "enhancement" label
-
-Please include:
-
-- Clear description
-- Steps to reproduce (for bugs)
-- Expected vs actual behavior
-- Screenshots if applicable
-- Environment details (OS, browser, PHP version)
 
 ---
 
@@ -772,19 +756,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-## 👤 Author
 
-<div align="center">
-
-### **Divyansh**
-
-🎓 B.Tech in Computer Science & Engineering
-💻 Full-Stack Developer | Student Innovator
-🌟 Passionate about building practical solutions
-
-[![Email](https://img.shields.io/badge/Email-divyanshgarg3105%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyanshgarg3105@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Divyansh3105-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Divyansh3105)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanshgarg3105)
 
 </div>
 
@@ -804,9 +776,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 Need help? Here's how to get support:
 
 - 📖 **Documentation**: Check this README and code comments
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/Divyansh3105/public-utility-management-system/discussions)
-- 🐛 **Issues**: [Report bugs](https://github.com/Divyansh3105/public-utility-management-system/issues)
-- 📧 **Email**: divyanshgarg3105@gmail.com
+
+- 📧 **Email**: tmalleswararao321@gmail.com
 
 ---
 
@@ -820,8 +791,8 @@ Need help? Here's how to get support:
 
 ---
 
-Made with ❤️ by [Divyansh](https://github.com/Divyansh3105)
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Divyansh3105.public-utility-management-system)
+
+
 
 </div>
